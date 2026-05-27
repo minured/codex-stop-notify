@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "$HOME/.codex/bin/codex-notify-simple-get.sh",
+            "timeout": 30,
+            "statusMessage": "发送 Codex 完成通知"
+          }
+        ]
+      }
+    ]
+  }
+}

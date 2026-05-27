@@ -1,0 +1,23 @@
+# 本仓库只保存通知脚本源码和公开示例配置。
+# 私密配置、Simple GET URL、token、真实域名/IP/SSH 入口、运行日志、去重状态都不得提交。
+*.env
+*.env.local
+*.log
+*.jsonl
+*.sqlite
+*.sqlite3
+*.db
+*.tmp
+.DS_Store
+._*
+
+# 本地私密部署配置：保存真实远端 SSH 入口，禁止提交。
+config/deploy.env
+config/*.local
+config/private-patterns.txt
+.env.deploy
+
+# 运行状态文件：由 hook 在本机生成，禁止提交。
+codex-stop-notify-dedupe.json
+codex-stop-notify-last-sent.json
+codex-stop-notify-events.jsonl
